@@ -1,0 +1,18 @@
+Origin_mcp (Origin MCP Server & Publication Figure Agent Skill)
+
+This project includes third-party code and adapts publication-figure QA/design
+conventions from the following open-source project:
+
+1. Yuan1z0825/nature-skills (`skills/nature-figure`)
+   - Source: https://github.com/Yuan1z0825/nature-skills
+   - License: Apache License, Version 2.0
+     (full text in LICENSE and .agents/skills/origin-mcp/scripts/vendor/LICENSE-APACHE-2.0.txt)
+   - Vendored verbatim files:
+     * .agents/skills/origin-mcp/scripts/vendor/audit_pdf_text.py
+     * .agents/skills/origin-mcp/scripts/vendor/audit_figure_collisions.py
+   - Adapted / derivative reference concepts:
+     * Publication figure contract, minimum 5 pt typography floor, and PDF QA
+       workflow in `.agents/skills/origin-mcp/references/` were adapted
+       and substantially rewritten for chemistry, catalysis, electrochemistry,
+       spectroscopy journals (ACS / Wiley / Nature Portfolio) and the OriginLab
+       Origin COM/MCP backend.

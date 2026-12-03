@@ -1,0 +1,28 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv.*/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local workspace outputs, scratch scripts, and Origin projects
+out/
+*.opju
+*.opj
+*.log
+
+# Local third-party reference dumps & screenshots (not redistributed)
+reference/
+reference_image/
+
+# Local experimental data (ignored by default to prevent publishing private lab data)
+data/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

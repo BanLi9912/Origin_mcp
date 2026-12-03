@@ -1,0 +1,19 @@
+NOTICE — Attribution & Third-Party Components
+
+This skill (`origin-mcp`) incorporates backend-neutral PDF QA scripts
+and adapts publication-figure quality-gate concepts from:
+
+- Project: Yuan1z0825/nature-skills (`skills/nature-figure`)
+- Source:  https://github.com/Yuan1z0825/nature-skills
+- License: Apache License, Version 2.0
+           (see `scripts/vendor/LICENSE-APACHE-2.0.txt`)
+
+Included verbatim under Apache-2.0:
+- `scripts/vendor/audit_pdf_text.py`
+- `scripts/vendor/audit_figure_collisions.py`
+
+Adapted for chemistry & OriginLab Origin:
+- The figure-contract and QA gate concepts in `references/` were adapted from
+  `nature-figure` and rewritten specifically for chemistry, electrochemistry,
+  catalysis, and spectroscopy conventions (ACS / Wiley / Nature Portfolio) and
+  the Windows OriginLab Origin COM/MCP workflow.
