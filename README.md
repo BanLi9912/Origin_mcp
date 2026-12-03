@@ -106,6 +106,14 @@ python -m pip install -r .agents/skills/origin-mcp/requirements.txt
 
 ---
 
+## 贡献者（Contributors）
+
+- **[@BanLi9912](https://github.com/BanLi9912)** — 项目发起人、化学领域绘图规范审定与实测验证
+- **Antigravity (Google DeepMind)** — AI 协作开发（Origin MCP 扩展、Skill 架构与化学参考规范编写、PDF 自动质检封装与开源整理）
+- **DeepSeek** — AI 协作开发（前期设计与开发协助）
+
+---
+
 ## 许可与致谢（License & Acknowledgments）
 
 - 本仓库采用 **Apache License 2.0** 协议开源，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
